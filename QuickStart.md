@@ -7,10 +7,10 @@ import scalaprops._
 
 object ListTest extends Scalaprops {
 
-  val testRevAndRevIsOriginal =
+  val revAndRevIsOriginal =
     Property.forAll { xs: List[Int] => xs.reverse.reverse == xs }
 
-  val testRevIsOriginal =
+  val revIsOriginal =
     Property.forAll { xs: List[Int] => xs.reverse == xs }
 
   val empty =
@@ -22,8 +22,8 @@ If you use sbt, put your Scalaprops properties in test directory. And then use t
 
 ```
 scalaprops.quickstart.ListTest$
-+- RevAndRevIsOriginal .................................................. Passed(100,0) 136
-`- RevIsOriginal ... Falsified(6,0,[Arg(0, List(-1695018313, -1188560358, 0, 1662514116))]) 5
++- revAndRevIsOriginal .................................................. Passed(100,0) 136
+`- revIsOriginal ... Falsified(6,0,[Arg(0, List(-1695018313, -1188560358, 0, 1662514116))]) 5
 [error] falsified scalaprops.quickstart.ListTest$ RevIsOriginal Falsified(6,0,[Arg(0, List(-1695018313, -1188560358, 0, 16625
 14116))])
 [info] scalaprops.quickstart.ListTest$ 261 ms
@@ -32,4 +32,4 @@ scalaprops.quickstart.ListTest$
 [info] Failed 1, Errors 0, Passed 1, Ignored 0
 ```
 
-Scalaprops collect variable or method as a test that returns 'Property' or 'Properties[A]' and name starts with "test".
+Scalaprops collect variable or method as a test that returns `Property` or `Properties[A]`.
