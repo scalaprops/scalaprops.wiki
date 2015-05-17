@@ -26,8 +26,8 @@ scalaprops.quickstart.ListTest$
 +- empty  Ignored(0,0,ignore a test) 85
 +- revAndRevIsOriginal .................................................. Passed(100,0) 217
 `- revIsOriginal . Falsified(2,0,[Arg(0, List(1433016875, -112171523))]) 4
-[error] falsified scalaprops.examples.List$ revIsOriginal Falsified(2,0,[Arg(0, List(1433016875, -112171523))])
-[info] scalaprops.examples.List$ 539 ms
+[error] falsified scalaprops.quickstart.ListTest$ revIsOriginal Falsified(2,0,[Arg(0, List(1433016875, -112171523))])
+[info] scalaprops.quickstart.ListTest$ 539 ms
 [info] done
 [info] Total test count: 3
 [info] Failed 1, Errors 0, Passed 1, Ignored 1
