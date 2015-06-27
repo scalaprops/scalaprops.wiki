@@ -34,3 +34,6 @@ scalaprops.quickstart.ListTest$
 ```
 
 Scalaprops collect variable or method as a test that returns `Property` or `Properties[A]`.
+
+
+see also <https://github.com/scalaprops/scalaprops-examples>
